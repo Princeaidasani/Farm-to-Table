@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN Scheme",
+    "description": "₹6,000 per year direct benefit transfer for small and marginal farmers.",
+    "benefits": "Direct cash benefit of ₹6,000 per year in three equal installments",
+    "eligibilityCriteria": {
+      "maxFarmSize": 2,
+      "targetGroup": "Small and marginal farmers",
+      "incomeLimit": null
+    },
+    "applicationDeadline": "2024-12-31T00:00:00Z",
+    "category": "Financial Support",
+    "targetGroup": "Small farmers",
+    "applicationUrl": "https://pmkisan.gov.in",
+    "isActive": true,
+    "status": "eligible"
+  },
+  {
+    "id": "crop-insurance",
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "description": "Comprehensive risk solution for crop loss due to natural calamities.",
+    "benefits": "Insurance coverage for crop losses due to natural disasters",
+    "eligibilityCriteria": {
+      "cropTypes": ["food grains", "cash crops", "horticulture"],
+      "coverage": "All natural risks"
+    },
+    "applicationDeadline": "2025-01-15T00:00:00Z",
+    "category": "Insurance",
+    "targetGroup": "All farmers",
+    "applicationUrl": "https://pmfby.gov.in",
+    "isActive": true,
+    "status": "pending"
+  },
+  {
+    "id": "soil-health",
+    "name": "Soil Health Card Scheme",
+    "description": "Free soil testing and nutrient recommendations for better crop yield.",
+    "benefits": "Free soil testing and customized fertilizer recommendations",
+    "eligibilityCriteria": {
+      "targetGroup": "All farmers"
+    },
+    "applicationDeadline": null,
+    "category": "Technical Support",
+    "targetGroup": "All farmers",
+    "applicationUrl": "https://soilhealth.dac.gov.in",
+    "isActive": true,
+    "status": "new"
+  },
+  {
+    "id": "kisan-credit",
+    "name": "Kisan Credit Card",
+    "description": "Easy access to credit for agricultural and allied activities.",
+    "benefits": "Low-interest loans for farming activities and equipment",
+    "eligibilityCriteria": {
+      "targetGroup": "Farmers with land ownership",
+      "creditScore": "Good"
+    },
+    "applicationDeadline": null,
+    "category": "Financial Support",
+    "targetGroup": "Land-owning farmers",
+    "applicationUrl": "https://pmkisan.gov.in/KCCApplicationForm.aspx",
+    "isActive": true,
+    "status": "eligible"
+  },
+  {
+    "id": "organic-farming",
+    "name": "Paramparagat Krishi Vikas Yojana",
+    "description": "Support for organic farming practices and certification.",
+    "benefits": "Financial assistance for organic farming conversion and certification",
+    "eligibilityCriteria": {
+      "farmingType": "Willing to convert to organic",
+      "groupFormation": "Required"
+    },
+    "applicationDeadline": "2024-11-30T00:00:00Z",
+    "category": "Sustainable Farming",
+    "targetGroup": "Organic farmers",
+    "applicationUrl": "https://pgsindia-ncof.gov.in",
+    "isActive": true,
+    "status": "eligible"
+  }
+]

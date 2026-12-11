@@ -1,0 +1,68 @@
+{
+  "demandPrediction": {
+    "tomatoes": {
+      "trend": "up",
+      "percentage": 15,
+      "timeframe": "Next 7 days",
+      "factors": ["Seasonal demand increase", "Export opportunities", "Weather favorable"]
+    },
+    "potatoes": {
+      "trend": "down",
+      "percentage": 8,
+      "timeframe": "Next 7 days",
+      "factors": ["Market oversupply", "Storage issues", "Competition from imports"]
+    },
+    "onions": {
+      "trend": "up",
+      "percentage": 22,
+      "timeframe": "Next 7 days",
+      "factors": ["Festival season", "Export demand", "Limited supply"]
+    },
+    "wheat": {
+      "trend": "stable",
+      "percentage": 2,
+      "timeframe": "Next 7 days",
+      "factors": ["Government procurement", "Buffer stock adequate"]
+    }
+  },
+  "pricingSuggestions": {
+    "tomatoes": {
+      "currentPrice": 45,
+      "marketPrice": 42,
+      "suggestion": "optimal",
+      "change": 7,
+      "recommendation": "Good time to sell"
+    },
+    "onions": {
+      "currentPrice": 38,
+      "marketPrice": 44,
+      "suggestion": "wait",
+      "change": 15,
+      "waitDays": 3,
+      "recommendation": "Wait 3 days for better prices"
+    },
+    "potatoes": {
+      "currentPrice": 28,
+      "marketPrice": 30,
+      "suggestion": "sell_now",
+      "change": -5,
+      "recommendation": "Sell immediately, prices may drop"
+    }
+  },
+  "weatherImpact": {
+    "today": {
+      "temperature": 28,
+      "humidity": 65,
+      "rainfall": 0,
+      "windSpeed": 12,
+      "recommendation": "Good day for harvesting tomatoes"
+    },
+    "forecast": {
+      "nextWeek": {
+        "rainProbability": 40,
+        "temperatureRange": [24, 32],
+        "recommendation": "Plan indoor storage for harvested crops"
+      }
+    }
+  }
+}
